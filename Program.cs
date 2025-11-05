@@ -3,39 +3,19 @@ using System.Globalization;
 
 var list = new List<string>
 {
-    "acorn", "accordion", "amber", "albatross", "apple", "applejack", "apricot", "aspen",
-    "artichoke", "avocado", "balloon", "banyan", "baboon", "barnacle", "beat", "bluejay",
-    "blueberry", "blizzard", "boat", "breeze", "bridge", "buttercup", "butterscotch", "butterfly",
-    "cabbage", "candle", "caterpillar", "castle", "citrine", "chair", "cherry", "cloud",
-    "cobblestone", "cobweb", "comet", "coral", "crown", "crimson", "cumin", "cumulus",
-    "dance", "dahlia", "door", "dragon", "dragonfly", "djembe", "dolphin", "dolphinfly",
-    "driftwood", "drum", "dune", "dandelion", "drizzle", "desert", "eagle", "eaglewood",
-    "echo", "echidna", "ember", "elephant", "emerald", "emperor", "everest", "everglade", "evergreen",
-    "fennel", "fiddlehead", "figment", "firefly", "firestorm", "flute", "fountain", "forest", "fresco",
-    "galaxy", "galleon", "gazelle", "gitar", "gondola", "gossamer", "gorilla", "grape", "grotto",
-    "hammock", "hamburger", "harlequin", "harpoon", "happy", "horizon", "house", "hummingbird", "hurricane",
-    "icicle", "igloo", "iguanodon", "indigo", "iris", "jacket", "javelin", "jackfruit", "jackal",
-    "jigsaw", "jungle", "junglecat", "kangaroo", "kelp", "kettle", "kiwifruit", "kiwi", "kiwiana",
-    "kraken", "labyrinth", "lamp", "lavender", "lemongrass", "lemon", "lemur", "lion", "lotus",
-    "marathon", "mariner", "mangrove", "mango", "mangoose", "meadow", "melon", "metal", "mirror", "monsoon",
-    "mountain", "mountainous", "nectar", "nectarine", "nightingale", "nightshade", "narwhal", "nectar", "narwhal",
-    "nose", "novel", "oasis", "octopus", "obsidian", "ocean", "oceanic", "onyx", "orangutan", "orange",
-    "orbit", "origami", "palisade", "panther", "peach", "pebble", "penguin", "piano", "pinecone", "pinnacle",
-    "poepie op je hoofd", "planet", "poem", "potion", "pyramid", "quagmire", "quicksand", "quintet", "quiver",
-    "quokka", "quartz", "quartzite", "rain", "rainbow", "raptor", "raccoon", "river", "reef", "robin",
-    "rocket", "rosewood", "saxophone", "sandstone", "sapphire", "school", "sequoia", "shadow", "song",
-    "squid", "station", "sunny", "sword", "snow", "snowflake", "tamarind", "table", "telescope", "tower",
-    "trampoline", "tulip", "tropic", "tornado", "umbrella", "umbra", "unicorn", "upland", "valerian",
-    "valley", "vanguard", "vineyard", "volcano", "voltage", "vulture", "whale", "whirlpool", "willow",
-    "willowisp", "wind", "windmill", "walnut", "walrus", "xenagogue", "xenial", "xenon", "xenops",
-    "xylitol", "xylophone", "yam", "yamaha", "yarrow", "yew", "yeti", "yogurt", "zebra", "zealot",
-    "zephyr", "zodiac", "zucchini", "Pneumonoultramicroscopicsilicovolcanoconiosis"
+    "Nugget" , "Pneumonoultramicroscopicsilicovolcanoconiosis" , "Walter" , "Spiderman", "Batman","Printer", "Developer", "Computer"
+    ,"Explosion", "Error", "Google", "Monitor", "USB","Hardware", "Software", "MEGAKNIGHT","Data", "Moederbord", "Graphics card", "Boat", "Vliegtuig",
+    "Brandweer", "Laptop", "Kat", "ForkNight", "Toren", "Bulbasaur", "Toetsenbord", "Ceruledge", "Gengar", "Venusaur", "Charizard","Charmander","Charmeleon",
+    "Badeend", "Digibord", "Arcade", "Furnace", "Keuken", "Pan","Aansprakelijkheidswaardevaststellingsveranderingen","kindercarnavalsoptochtvoorbereidingswerkzaamhedencomitéleden",
+    "Methionylthreonylthreonylglutaminylalanylprolylthreonylphenylalanylvalylphenylalanylglutaminylglycylserylglutaminylserylisoleucylglutamylthreonylleucylglycylalanylglutaminylglutamylserylleucylphenylalanylvalylarginylglutaminylthreonylthreonylglutaminylalanylprolylthreonylphenylalanylvalylphenylalanylglutaminylglycylserylglutaminylserylisoleucylglutamylthreonylleucylglycylalanylglutaminylglutamylserylleucylphenylalanylvalylarginylglutaminylthreonylthreonylglutaminylalanylprolylthreonylphenylalanylvalylphenylalanylglutaminylglycylserylglutaminylserylisoleucylglutamylthreonylleucylglycylalanylglutaminylglutamylserylleucylphenylalanylvalylarginylglutaminylthreonylthreonylglutaminylalanylprolylthreonylphenylalanylvalylphenylalanylglutaminylglycylserylglutaminylserylisoleucylglutamylthreonylleucylglycylalanylglutaminylglutamylserylleucylphenylalanylvalylarginylglutaminylthreonylthreonylglutaminylalanylprolylthreonylphenylalanylvalylphenylalanylglutaminylglycylserylglutaminylserylisoleucylglutamylthreonylleucylglycylalanylglutaminylglutamylserylleucylphenylalanylvalylarginylglutaminylthreonylthreonylglutaminylalanylprolylthreonylphenylalanylvalylphenylalanylglutaminylglycylserylglutaminylserylisoleucylglutamylthreonylleucylglycylalanylglutaminylglutamylserylleucylphenylalanylvalylarginylglutaminylthreonylthreonylglutaminylalanylprolylthreonylphenylalanylvalylphenylalanylglutaminylglycylserylglutaminylserylisoleucylglutamylthreonylleucylglycylalanylglutaminylglutamylserylleucylphenylalanylvalylarginylglutaminylthreonylthreonylglutaminylalanylprolylthreonylphenylalanylvalylphenylalanylglutaminylglycylserylglutaminylserylisoleucylglutamylthreonylleucylglycylalanylglutaminylglutamylserylleucylphenylalanylvalylarginyl",
+    "Zonnestraal", "Zwaard", "Schild","Pizza", "Muis","Muismat","Deur", "Water", "Eend","Console.WriteLine('')","print('')", "Chatgpt", "Draak", "Pancakes", "Monkey","Waddle dee", "Debugging","PacMan", "Hangman", "Pokeball"
+    , "Portal", "Multiverse", "Nightmare", "Castle", "Hell", "Cd", "Skibidi", "R2D2", "Skills", "Pinguin", "Diglett"
 };
 
 bool x = true;
 while (x == true)
 {
-    Console.WriteLine("Welcome to Hangman!\nRules: \n1)Only 1 letter the rest doesnt count\n2)Have fun!\nStart?(y/n)");
+    Console.WriteLine("Welcome to Hangman!\nRules: \n1)Only 1 letter the rest doesnt count\n2)Have fun!(Note: There may be numbers)\nStart?(y/n)");
     string start = Console.ReadLine();
     if (start == "y")
     {
